@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  color: white;
+}
+
+/* For Webkit Browsers (Chrome, Safari, Edge)
+::-webkit-scrollbar {
+    display: none; 
+  }
+  
+  /* For Firefox 
+  html {
+    scrollbar-width: none; Hide scrollbar
+  }
+
+  */
+
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: transparent;
+  border: 1px solid white;
+  border-radius: 20px;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: #2fedbf;
+  border-radius: 20px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(30, 64, 175);
+}
+
+/* Mobile view - reduce scrollbar width to 3px */
+@media (max-width: 640px) {
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+}

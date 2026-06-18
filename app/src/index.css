@@ -1,0 +1,65 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Krona+One&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Oxanium&display=swap");
+
+@font-face {
+	font-family: "Levi Adobe Dia";
+	src: url("/public//fonts//levi-adobe-dia.regular.ttf") format("truetype");
+	font-weight: normal;
+	font-style: normal;
+}
+
+:root {
+	--app-height: 100vh;
+}
+
+#root,
+.app-container {
+	height: 100%;
+	min-height: var(--app-height);
+	display: flex;
+	flex-direction: column;
+}
+
+body {
+	background-color: black;
+	height: var(--app-height);
+	margin: 0;
+	font-family: "Open Sans", sans-serif;
+	font-optical-sizing: auto;
+	font-style: normal;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+code {
+	font-family: source-code-pro, Menlo, Monaco, Consolas, "Courier New",
+		monospace;
+}
+
+.krona {
+	font-family: "Krona One", sans-serif;
+}
+
+.notification {
+	font-size: 20px;
+	font-family: "Oxanium";
+	background: -webkit-linear-gradient(#eee, #68fe43);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+}
+
+.moreLinkButton {
+	background: linear-gradient(109.67deg,
+			#3919ff -4.47%,
+			#1c020d -4.47%,
+			#2a0d81 60.98%);
+}
+
+.input {
+	-webkit-touch-callout: default;
+}
